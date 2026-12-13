@@ -1,0 +1,11 @@
+groq
+langgraph
+langchain-core
+langchain-groq
+python-dotenv
+streamlit>=1.31.0
+SpeechRecognition
+sounddevice
+soundfile
+numpy
+gTTS
